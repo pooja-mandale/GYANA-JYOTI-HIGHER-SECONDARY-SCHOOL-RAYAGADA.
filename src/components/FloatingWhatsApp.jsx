@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { FaWhatsapp } from 'react-icons/fa';
 export default function FloatingWhatsApp() {
-  const phoneNumber = '919583931222'; // Replace with actual number
+  const phoneNumber = '918658372642'; // Updated number from MD inquiry
   const message = 'Hello! I need some information about admission in Gyana Jyoti Higher Secondary School.';
 
   return (

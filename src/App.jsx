@@ -1,7 +1,9 @@
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Faculty from './components/Faculty';
 import Facilities from './components/Facilities';
+import Rules from './components/Rules';
 import Gallery from './components/Gallery';
 import Admission from './components/Admission';
 import Contact from './components/Contact';
@@ -14,7 +16,9 @@ function App() {
       <Navbar />
       <Hero />
       <About />
+      <Faculty />
       <Facilities />
+      <Rules />
       <Gallery />
       <Admission />
       <Contact />

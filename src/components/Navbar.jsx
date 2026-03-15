@@ -6,7 +6,9 @@ import logo from '../assets/logo.png';
 const navItems = [
   { name: 'Home', href: '#home' },
   { name: 'About', href: '#about' },
+  { name: 'Faculty', href: '#faculty' },
   { name: 'Facilities', href: '#facilities' },
+  { name: 'Rules', href: '#rules' },
   { name: 'Gallery', href: '#gallery' },
   { name: 'Admission', href: '#admission' },
   { name: 'Contact', href: '#contact' },

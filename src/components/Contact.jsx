@@ -91,7 +91,10 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-xl mb-1 text-orange-400">Phone</h4>
+                    <p className="text-blue-50/80 text-lg">+91 94376 43643</p>
+                    <p className="text-blue-50/80 text-lg">+91 86583 72642</p>
                     <p className="text-blue-50/80 text-lg">+91 95839 31222</p>
+                    <p className="text-blue-50/60 text-sm mt-2"><span className="text-orange-400/80 font-semibold">MD:</span> Manoj Kumar Padhi</p>
                   </div>
                 </div>
 

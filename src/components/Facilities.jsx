@@ -1,35 +1,63 @@
 import { motion } from 'framer-motion';
-import { Wind, Droplets, BookOpen, UserCheck, Shield } from 'lucide-react';
+import { Wind, Droplets, BookOpen, UserCheck, Shield, Award, Users, Star } from 'lucide-react';
 
 export default function Facilities() {
   const facilities = [
     {
-      title: 'AC Class Rooms',
-      description: 'Fully air-conditioned, spacious classrooms providing a comfortable learning environment.',
-      icon: <Wind className="w-12 h-12 text-blue-500 group-hover:text-white transition-colors duration-300" />,
+      title: 'Expert Faculty',
+      description: 'Excellent and experienced teachers including special classes for Dance, Yoga, and support for all subjects.',
+      icon: <UserCheck className="w-12 h-12 text-blue-500 group-hover:text-white transition-colors duration-300" />,
       color: 'bg-blue-50',
       hoverColor: 'hover:bg-blue-500',
     },
     {
-      title: 'Drinking Water',
-      description: 'Clean and safe drinking water facilities with both hot and cold options available 24/7.',
-      icon: <Droplets className="w-12 h-12 text-cyan-500 group-hover:text-white transition-colors duration-300" />,
+      title: 'AC Class Rooms',
+      description: 'Fully air-conditioned, spacious classrooms with CCTV surveillance for a safe and comfortable learning environment.',
+      icon: <Wind className="w-12 h-12 text-cyan-500 group-hover:text-white transition-colors duration-300" />,
       color: 'bg-cyan-50',
       hoverColor: 'hover:bg-cyan-500',
     },
     {
-      title: 'Modern Methodology',
-      description: 'Interactive teaching methods equipped with modern educational tools.',
+      title: 'Study Materials',
+      description: 'Text books, sample papers, bags, uniforms, and study materials provided to all students.',
       icon: <BookOpen className="w-12 h-12 text-purple-500 group-hover:text-white transition-colors duration-300" />,
       color: 'bg-purple-50',
       hoverColor: 'hover:bg-purple-500',
     },
     {
-      title: 'Expert Guidance',
-      description: 'Personalized mentoring and career guidance from experienced professionals.',
-      icon: <UserCheck className="w-12 h-12 text-orange-500 group-hover:text-white transition-colors duration-300" />,
+      title: 'Drinking Water',
+      description: 'Safe and purified drinking water facilities with both hot and cold options.',
+      icon: <Droplets className="w-12 h-12 text-blue-600 group-hover:text-white transition-colors duration-300" />,
+      color: 'bg-blue-50',
+      hoverColor: 'hover:bg-blue-600',
+    },
+    {
+      title: 'Separate Hostels',
+      description: 'Dedicated hostel facilities for boys and girls with personal attention and discipline.',
+      icon: <Shield className="w-12 h-12 text-emerald-500 group-hover:text-white transition-colors duration-300" />,
+      color: 'bg-emerald-50',
+      hoverColor: 'hover:bg-emerald-500',
+    },
+    {
+      title: 'Regular Tests',
+      description: 'Regular test series, various types of examinations, and special doubt clearing classes.',
+      icon: <Award className="w-12 h-12 text-yellow-500 group-hover:text-white transition-colors duration-300" />,
+      color: 'bg-yellow-50',
+      hoverColor: 'hover:bg-yellow-500',
+    },
+    {
+      title: 'Career Guidance',
+      description: 'Comprehensive career guidance and counseling to help students choose the right path.',
+      icon: <Users className="w-12 h-12 text-orange-500 group-hover:text-white transition-colors duration-300" />,
       color: 'bg-orange-50',
       hoverColor: 'hover:bg-orange-500',
+    },
+    {
+      title: 'Holistic Growth',
+      description: 'Dance and Yoga classes along with indoor games for physical and mental well-being.',
+      icon: <Star className="w-12 h-12 text-pink-500 group-hover:text-white transition-colors duration-300" />,
+      color: 'bg-pink-50',
+      hoverColor: 'hover:bg-pink-500',
     },
   ];
 

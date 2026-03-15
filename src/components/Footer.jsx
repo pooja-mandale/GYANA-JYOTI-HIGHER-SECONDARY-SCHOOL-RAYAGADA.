@@ -88,15 +88,28 @@ export default function Footer() {
                 <MapPin className="text-orange-400 shrink-0 mt-1" size={20} />
                 <span>Gyana Jyoti Higher Secondary School, Rayagada, Odisha, India - 765001</span>
               </li>
-              <li className="flex items-center gap-4 text-blue-100/80">
-                <Phone className="text-orange-400 shrink-0" size={20} />
-                <span>+91 95839 31222</span>
+              <li className="flex flex-col gap-2 text-blue-100/80">
+                <div className="flex items-center gap-4">
+                  <Phone className="text-orange-400 shrink-0" size={20} />
+                  <span>+91 94376 43643</span>
+                </div>
+                <div className="flex items-center gap-4 ml-9">
+                  <span>+91 86583 72642</span>
+                </div>
+                <div className="flex items-center gap-4 ml-9">
+                  <span>+91 95839 31222</span>
+                </div>
               </li>
               <li className="flex items-center gap-4 text-blue-100/80">
                 <Mail className="text-orange-400 shrink-0" size={20} />
                 <span>info@gyanajyoti.edu.in</span>
               </li>
             </ul>
+            <div className="mt-8 pt-6 border-t border-white/10 space-y-2 text-sm text-blue-200/70">
+              <p><span className="text-orange-400/80 font-semibold uppercase text-xs tracking-wider">Managing Director:</span> Manoj Kumar Padhi</p>
+              <p><span className="text-orange-400/80 font-semibold uppercase text-xs tracking-wider">SAMS Code:</span> 27135103</p>
+              <p><span className="text-orange-400/80 font-semibold uppercase text-xs tracking-wider">UDISE Code:</span> 21271401352</p>
+            </div>
           </div>
         </div>
 
