@@ -13,7 +13,8 @@ export default function Gallery() {
   ];
 
   return (
-    <section id="gallery" className="py-24 bg-gray-50 relative">
+    // FIX: Added id="gallery" and scroll-mt-24 for navigation support
+    <section id="gallery" className="py-24 bg-gray-50 relative scroll-mt-20 md:scroll-mt-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <motion.div
