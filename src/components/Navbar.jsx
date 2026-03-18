@@ -18,21 +18,20 @@ export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const scrollToSection = (e, href) => {
-    e.preventDefault();
+    if (e) e.preventDefault();
     setIsOpen(false);
 
     const targetId = href.replace('#', '');
     const elem = document.getElementById(targetId);
 
     if (elem) {
-      // Offset matches your navbar height (h-20/24)
-      const offset = 80;
-      const targetPosition = elem.offsetTop - offset;
-
-      window.scrollTo({
-        top: targetPosition,
-        behavior: 'smooth'
-      });
+      // Use a small timeout to ensure state transitions don't block the scroll behavior
+      setTimeout(() => {
+        elem.scrollIntoView({ 
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }, 50);
     } else {
       console.warn(`Section with ID ${targetId} not found!`);
     }
